@@ -50,3 +50,10 @@ table{
 .actinídios{
     background-color: rgb(184, 134, 184);
 }
+
+td:not(.nd):hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    box-shadow: 1px 1px 1px rgb(0, 0, 0, 4);
+    transition: 0.2s;
+}
